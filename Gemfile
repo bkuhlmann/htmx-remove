@@ -21,7 +21,7 @@ group :test do
   gem "launchy", "~> 3.0"
   gem "rack-test", "~> 2.1"
   gem "rackup", "~> 2.1"
-  gem "refinements", "~> 14.0"
+  gem "refinements", "~> 15.0"
   gem "rspec", "~> 3.13"
   gem "webrick", "~> 1.9"
 end
